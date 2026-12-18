@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">NovaMind AI</string>
+    <string name="app_subtitle">Step-by-step math help from photos</string>
+
+    <string name="action_take_photo">Take Photo</string>
+    <string name="action_upload_image">Upload Image</string>
+    <string name="action_enter_manually">Enter Question Manually</string>
+    <string name="action_hide_manual">Hide Manual Input</string>
+    <string name="action_solve">Solve Step by Step</string>
+    <string name="action_solving">Solving Step by Step…</string>
+    <string name="action_try_again">Try Again</string>
+    <string name="action_clear_photo">Remove photo</string>
+    <string name="action_clear_question">Clear question</string>
+    <string name="action_clear_all">Start New Problem</string>
+
+    <string name="photo_placeholder_title">Add a math problem photo</string>
+    <string name="photo_placeholder_subtitle">Take a clear picture or upload one from your gallery</string>
+    <string name="photo_ready_label">Photo attached</string>
+
+    <string name="manual_input_label">Type your math question</string>
+    <string name="manual_input_placeholder">e.g. Solve 2x² - 5x - 3 = 0</string>
+    <string name="manual_input_hint">You can type a question alone or add context to your photo.</string>
+
+    <string name="solution_section_title">Solution</string>
+    <string name="solution_empty_title">Ready when you are</string>
+    <string name="solution_empty_body">Your clear step-by-step explanation and final answer will appear here.</string>
+    <string name="solution_loading_title">Working through the steps…</string>
+    <string name="solution_loading_body">Reading your problem and checking each mathematical step.</string>
+    <string name="solution_writing_body">Organizing the explanation clearly…</string>
+    <string name="solution_problem_label">Recognized Problem</string>
+    <string name="solution_final_answer_label">Final Answer</string>
+    <string name="solution_key_concept_label">Key Concept</string>
+    <string name="solution_step_number">Step %1$d</string>
+
+    <string name="error_no_input">Please take a photo, upload an image, or enter a question first.</string>
+    <string name="error_camera_permission">Camera permission is needed to take a photo. You can also upload an image from your gallery.</string>
+    <string name="error_image_load">Could not load the selected image. Please try another photo.</string>
+    <string name="error_camera_unavailable">Could not open the camera on this device. Please upload an image instead.</string>
+
+    <string name="cd_app_logo">NovaMind AI logo</string>
+    <string name="cd_uploaded_math_photo">Uploaded mathematics problem photo</string>
+    <string name="cd_remove_photo">Remove attached photo</string>
+    <string name="cd_clear_question">Clear manual question text</string>
+    <string name="cd_take_photo">Take a photo of a math problem</string>
+    <string name="cd_upload_image">Upload a math problem image from gallery</string>
+</resources>
